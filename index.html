@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enphy Gadgets shop 🛍️
+</title>
+
+<link rel="stylesheet" href="styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Playfair+Display:wght@500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>Enphy Gadgets shop 🛍️</h1>
+        <p>📱 Phones & Accessories 💎 Quality gadgets at the best prices</p>
+        
+        <p>📍  Kampala, UG kooki tower</p>
+        <p>+256-769-800-748</p>
+        <button onclick="scrollToProducts()">Shop PRODUCTS</button>
+    </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products" id="products">
+    <h2>PRODUCTS</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="images/airpods pro 2.webp">
+            <h3>AIRPODS PRO 2</h3>
+            <p>FIRST GENERATION</p>
+            <span>70,000/=UGX</span>
+            <button onclick="addToCart('airpods pro 2',70000)">Add</button>
+        </div>
+
+        <div class="card">
+            <img src="images/camera.jpeg">
+            <h3>CAMERA</h3>
+            <p>INSTANT PHOTOS</p>
+            <span>400,000/=UGX</span>
+            <button onclick="addToCart('CAMERA',400000)">Add</button>
+        </div>
+
+        <div class="card">
+            <img src="images/google pixel 9 pro.webp">
+            <h3>GOOGLE PIXEL 9 PRO</h3>
+            <p>128GB STORAGE</p>
+            <span>2,200,000/=UGX</span>
+            <button onclick="addToCart('GOOGLE PIXEL 9 PRO',2200000)">Add</button>
+        </div>
+
+        <div class="card">
+            <img src="images/iphone 14 pro.webp">
+            <h3>IPHONE 14 PRO</h3>
+            <p>256GB STORAGE</p>
+            <span>1,800,000/=UGX</span>
+            <button onclick="addToCart('IPHONE 14 PRO',1800000)">Add</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- CART BAR -->
+<div class="cart-bar">
+    <div>
+        🛒 <span id="count">0</span> items
+    </div>
+    <div>
+        Total: UGX <span id="total">0</span>
+    </div>
+    <button onclick="checkout()">Order Now</button>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <h3>
+Enphy Gadgets shop 🛍️
+</h3>
+    
+    <p>📞 +256-769-800-748</p>
+    <p>© 2026 Enphy Gadgets shop 🛍️. All rights reserved.</p>
+    <a href="https://advanced-brands.github.io/Portfolio/" class="footer-brand-logo" target="_blank"><img src="images/AB logo.png" alt="Advanced Brands"></a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
